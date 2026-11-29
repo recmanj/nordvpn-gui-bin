@@ -7,7 +7,7 @@ pkgbase = nordvpn-gui-bin
 	arch = aarch64
 	license = GPL-3.0-only
 	license = LicenseRef-NordVPN
-	depends = nordvpn>=6.1.1
+	depends = nordvpn>=6.1.0
 	depends = at-spi2-core
 	depends = cairo
 	depends = fontconfig
