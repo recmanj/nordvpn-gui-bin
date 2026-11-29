@@ -11,7 +11,7 @@ url='https://nordvpn.com/download/linux/'
 license=('GPL-3.0-only' 'LicenseRef-NordVPN')
 # Upstream pins the daemon to the same version. >= lets nordvpn-bin be
 # upgraded first instead of the two having to be installed together.
-depends=("nordvpn>=$pkgver" at-spi2-core cairo fontconfig gdk-pixbuf2 glib2 glibc gtk3
+depends=("nordvpn>=6.1.0" at-spi2-core cairo fontconfig gdk-pixbuf2 glib2 glibc gtk3
 	harfbuzz hicolor-icon-theme libepoxy libgcc libstdc++ libx11 pango)
 provides=("$_pkgname=$pkgver")
 conflicts=("$_pkgname")
