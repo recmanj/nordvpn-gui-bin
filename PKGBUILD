@@ -2,7 +2,7 @@
 
 pkgname=nordvpn-gui-bin
 _pkgname=nordvpn-gui
-pkgver=6.1.1
+pkgver=6.2.0
 pkgrel=1
 pkgdesc='NordVPN graphical interface (binary release)'
 arch=(x86_64 aarch64)
@@ -21,8 +21,8 @@ source_x86_64=("$_pool/${_pkgname}_${pkgver}_amd64.deb")
 source_aarch64=("$_pool/${_pkgname}_${pkgver}_arm64.deb")
 # The deb is not signed; these come from the signed repo metadata,
 # see .github/scripts/upstream.sh
-sha256sums_x86_64=('f64ffe37ce483c0f717b8b565825cce2d7e350885c5b8470a0641ae93d25cd01')
-sha256sums_aarch64=('a26f482ff4e0b4b2f71cc7747689ec91d389efc9ae8a82f039ae6b0163f9c101')
+sha256sums_x86_64=('4170c4fdef9154536953ed5a081a5c25740ea2aac9e29b99f19127ebab9c937b')
+sha256sums_aarch64=('a6c9693e519a8cce742a0d96cf8ace353ce8fe5d318ffe4d6e8ba8e3e91365e2')
 
 prepare() {
 	rm -rf data
