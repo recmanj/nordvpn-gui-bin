@@ -15,6 +15,6 @@ concurrency:
 
 jobs:
   validate:
-    uses: recmanj/github-workflows/.github/workflows/arch-ci.yml@fbb01cb80a90e80a2801aaec1bb11b76cc0bfc98 # v2.1.0
+    uses: recmanj/github-workflows/.github/workflows/arch-ci.yml@0f4d8c071922b140c8829dadf813aaab2afe8525 # v2.1.1
     permissions:
       contents: read
